@@ -21,7 +21,7 @@ const User = require("./models/user.js");
 const store = MongoStore.create({
     mongoUrl: dbUrl,
     crypto:{
-        secret: SECRET
+        secret: process.env.SECRET
     },
     touchAfter: 24 * 3600
 });
@@ -32,7 +32,7 @@ store.on("err", ()=>{
 
 const seesionOptions ={
     store,
-    secret: SECRET, 
+    secret: process.env.SECRET, 
     resave: false, 
     saveUninitialized: true,
     cookie:{
