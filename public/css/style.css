@@ -1,0 +1,137 @@
+body{
+    font-family: "Plus Jakarta Sans", sans-serif !important;
+    font-optical-sizing: auto;
+    font-style: normal;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container{
+    flex: 1;
+}
+
+
+/*NavBar*/
+.navbar{
+    height: 5rem;
+    background-color: white;
+}
+
+.fa-compass{
+    color: #fe424d;
+    font-size: 2rem;
+}
+
+.nav-link{
+    color: #222222 !important;
+}
+
+/*Footer*/
+.f-info{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #ededed;
+}
+.f-info-socials, .f-info-brand, .f-info-terms{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0.5rem;
+}
+
+.f-info-terms a{
+    text-decoration: none;
+    color: #222222;
+    margin-left: 0.5rem;
+}
+
+.f-info-terms a:hover{
+    text-decoration: underline;
+}
+
+.f-info-social i{
+    font-size: 1.2rem;
+    margin-right: 0.8rem;
+    margin-top: 0.5rem;
+}
+
+/*Cards*/
+.listing-card{
+    border: none !important;
+    margin-bottom: 2rem;
+}
+
+.card-img-top{
+    width: 100%;
+    border-radius: 1rem;
+    object-fit: cover;
+}
+
+.card-body{
+    padding: 0;
+}
+
+.card-text p{
+    font-weight: 400 !important;
+}
+
+.listing-link {
+    text-decoration: none;
+}
+
+.card-img-overlay{
+    opacity: 0;
+}
+
+.card-img-overlay:hover{
+    opacity: 0.2;
+    background-color: white;
+}
+
+/* New Listing */
+.add-btn{
+    border: none !important;
+    background-color: #fe424d !important;
+    margin-bottom: 3rem;
+}
+
+.label{
+    margin-bottom: 1.5rem;
+    line-height: 0.5rem;
+}
+
+/* Edit listing */
+.update-btn{
+    border: none !important;
+    background-color: #fe424d !important;
+}
+
+.edit-btn{
+    border: none !important;
+    background-color: #fe424d !important;
+}
+
+.show-img {
+    height: 30vh;
+}
+
+.btns{
+    display: flex;
+    margin-left: 18rem;
+    margin-bottom: 2rem;
+}
+
+.show-card{
+    padding-left: 0;
+    padding-right: 0;
+}
+
+/* Map */
+#map { 
+    height: 400px;
+    width: 80vh;
+}
