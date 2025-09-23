@@ -6,7 +6,6 @@ const express = require("express");
 const app = express();
 const mongoose = require("mongoose");
 const path = require("path");
-// const MONGO_URL = "mongodb://127.0.0.1:27017/rightmove";
 const dbUrl = process.env.ATLASDB_URL;
 const methodOverride = require("method-override");
 const ejsMate = require("ejs-mate");
@@ -88,16 +87,6 @@ app.use((req, res, next)=>{
 app.use("/listings", listingRouter);
 app.use("/listings/:id/reviews", reviewRouter);
 app.use("/", userRouter);
-
-// app.get("/demo", async (req, res)=>{
-//     let fakeuser = new User({
-//         email: "bary@example.com",
-//         username: "bary_puar"
-//     });
-
-//     let registerUser = await User.register(fakeuser, "helloworld");
-//     res.send(registerUser);
-// });
 
 app.all(/.*/, (req, res, next)=>{
     next(new ExpressError(404, "Page Not Found/Click on Explore"));
